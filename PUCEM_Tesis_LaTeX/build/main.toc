@@ -1,0 +1,17 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Lista de Apéndices}{\es@scroman {x}}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Método}{3}{chapter.2}%
+\contentsline {section}{Diseño de investigación}{3}{section*.2}%
+\contentsline {section}{Población y muestra}{4}{section*.2}%
+\contentsline {section}{Técnicas e instrumentos}{4}{section*.2}%
+\contentsline {section}{Procedimiento}{4}{table.caption.3}%
+\contentsline {section}{Consideraciones éticas}{6}{figure.caption.4}%
+\contentsline {chapter}{\numberline {3}Resultados}{7}{chapter.3}%
+\contentsline {section}{Resultados de Levantamiento y Análisis Cuantitativo}{7}{section*.5}%
+\contentsline {section}{Arquitectura del Sistema e Interfaz de Usuario}{8}{section*.5}%
+\contentsline {section}{Implementación Transaccional y Rendimiento}{8}{section*.5}%
+\contentsline {chapter}{\numberline {4}Discusión}{10}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Conclusiones}{12}{chapter.5}%
+\contentsline {chapter}{Referencias bibliográficas}{15}{chapter*.10}%
+\contentsline {chapter}{\numberline {6}Apéndice A. Interfaces de la Plataforma E-commerce}{16}{chapter.6}%

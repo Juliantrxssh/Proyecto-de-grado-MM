@@ -1,0 +1,51 @@
+\chapter{Método}
+
+El presente capítulo detalla la estructura procedimental y técnica ejecutada para el desarrollo de la plataforma de comercio electrónico de la empresa Variedades Melany. La investigación se fundamenta en un enfoque sistemático que permite diagnosticar las deficiencias del modelo físico de ventas y, posteriormente, estructurar una solución de software escalable. La metodología garantiza la trazabilidad del proceso de ingeniería, desde la captura de los requerimientos iniciales hasta la configuración del entorno transaccional.
+
+\section{Diseño de investigación}
+El proyecto adopta un diseño de investigación aplicada de carácter tecnológico, complementado con un enfoque metodológico mixto con predominancia cuantitativa. El componente cuantitativo se centra en el estudio estadístico y numérico de la información comercial histórica del establecimiento, cuantificando el volumen de inventario, la frecuencia de rotación de productos y los índices de desabastecimiento. Por su parte, la dimensión tecnológica aplicada abarca el diseño arquitectónico de software, el cual no busca únicamente describir el problema operativo, sino intervenir de forma directa mediante la construcción de un sistema de gestión de contenidos (CMS) parametrizado bajo las lógicas de negocio de la organización. El diseño es transversal, dado que la recolección de datos operativos se realiza en un periodo específico para establecer la línea base del desarrollo.
+
+\section{Población y muestra}
+Dada la naturaleza del proyecto, la población objeto de estudio no se compone de individuos externos, sino del ecosistema operativo y la totalidad de los registros de la empresa Variedades Melany. La población abarca los métodos físicos de control de inventario, los registros manuales de ventas y el catálogo completo de ropa y accesorios disponibles. Se aplicó un muestreo no probabilístico por conveniencia, seleccionando el flujo de información comercial correspondiente al último periodo fiscal documentado por la empresa. Esta muestra de datos permitió dimensionar el volumen de transacciones simultáneas que deberá soportar la base de datos relacional y definir las categorías de productos dentro de la plataforma.
+
+\section{Técnicas e instrumentos}
+Para la recolección, análisis y procesamiento de la información se emplearon herramientas alineadas tanto con el análisis de sistemas como con la ciencia de datos. El levantamiento de requerimientos se ejecutó mediante análisis documental de los registros físicos. Posteriormente, para el tratamiento del estudio cuantitativo de requerimientos, se definió el uso de entornos de programación interactiva (Google Colab con Python) para la limpieza de datos comerciales y la generación de imágenes analíticas (gráficos de dispersión y barras) que respaldan la toma de decisiones arquitectónicas. 
+
+A continuación, se documentan los instrumentos técnicos empleados en la investigación:
+
+\begin{table}[h!]
+\centering
+\caption{Instrumentos de recolección y análisis de datos}
+\begin{tabular}{p{4.5cm} p{8cm}}
+\hline
+\textbf{Instrumento} & \textbf{Descripción} \\
+\hline
+Análisis documental histórico & Extracción de métricas de ventas e inventario a partir de libros contables físicos para identificar quiebres de stock. \\
+Entornos de Notebooks (Python) & Scripts desarrollados en Google Colab para procesar los datos cuantitativos y generar visualizaciones gráficas del comportamiento comercial. \\
+Matriz de requerimientos & Documento técnico que clasifica las necesidades operativas en requerimientos funcionales y no funcionales del entorno web. \\
+Modelado de bases de datos & Diagramas Entidad-Relación (DER) para estructurar la persistencia de datos en MySQL. \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Procedimiento}
+El desarrollo técnico e investigativo se ejecutó a través de un ciclo de vida estructurado en cuatro fases metodológicas secuenciales:
+
+\begin{enumerate}
+    \item \textbf{Fase 1: Levantamiento de información:} Consistió en la auditoría de los métodos manuales de la empresa y la recolección de los datos cuantitativos del inventario. En esta etapa se definieron los límites del entorno de desarrollo Localhost.
+    \item \textbf{Fase 2: Arquitectura del sistema:} Implicó el diseño del modelo relacional en MySQL y la estructuración del mapa de navegación del sitio. Se establecieron los parámetros de interconexión entre el núcleo de WordPress y el motor de base de datos.
+    \item \textbf{Fase 3: Diseño UI/UX:} Abarcó la maquetación de las interfaces visuales enfocadas en la experiencia del usuario final, garantizando la correcta categorización de ropa y accesorios, y la usabilidad del catálogo digital.
+    \item \textbf{Fase 4: Implementación transaccional:} Correspondió a la instalación, configuración y parametrización del plugin WooCommerce. Se automatizaron las reglas de negocio, los disparadores de actualización de stock y las pasarelas de control interno.
+\end{enumerate}
+
+El flujo de integración entre estas etapas se esquematiza en el diagrama de arquitectura funcional del proyecto.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.8\textwidth]{imagenes/arquitectura_fases.png}
+\caption{Esquema metodológico de las fases de implementación del sistema.}
+\label{fig:fases_metodologicas}
+\end{figure}
+
+\section{Consideraciones éticas}
+El manejo de la información comercial de Variedades Melany se rigió bajo estrictos protocolos de confidencialidad. Los datos históricos de ventas, inventarios y márgenes de ganancia proporcionados por la administración fueron utilizados de manera exclusiva para el dimensionamiento de la base de datos MySQL y el análisis cuantitativo en Python. El entorno de desarrollo Localhost garantizó un aislamiento total de la información, previniendo exposiciones a redes públicas durante las fases de diseño y pruebas. La empresa otorgó el consentimiento informado para el uso de su identidad corporativa, logotipos y variables de negocio dentro del marco de la evaluación académica de la institución.

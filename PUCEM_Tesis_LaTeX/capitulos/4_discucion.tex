@@ -1,0 +1,18 @@
+\chapter{Discusión}
+
+El análisis de los resultados obtenidos tras la implementación de la tienda virtual en Variedades Melany confirma que la digitalización de los procesos comerciales reduce de forma drástica las inconsistencias logísticas. La tasa de error del 14.8\% identificada durante la primera fase metodológica reflejaba un problema estructural derivado de la administración manual. Al trasladar el catálogo de ropa y accesorios a la arquitectura de WooCommerce, la trazabilidad de la mercancía pasó a ser un proceso inherente a cada transacción. Este comportamiento concuerda con los postulados de \cite{Turban2017}, quienes sostienen que la integración de bases de datos relacionales en entornos minoristas elimina la asimetría de información entre el inventario físico y los registros contables.
+
+La parametrización del sistema en el entorno Localhost demostró que la conjunción de WordPress y MySQL proporciona una infraestructura sólida para gestionar múltiples consultas concurrentes sin degradación del servicio. La mejora en los tiempos operativos, evidenciada en el capítulo anterior, valida la pertinencia de la segunda fase metodológica centrada en la arquitectura del sistema. Automatizar el proceso de deducción de stock y el cierre de caja libera recursos administrativos, permitiendo a la empresa enfocar su esfuerzo logístico en la rotación de productos y la expansión comercial, en lugar de la corrección de fallos manuales.
+
+Desde la perspectiva del usuario, el diseño de las interfaces visuales (Fase 3) jugó un papel determinante. La organización jerárquica del catálogo mitiga la saturación cognitiva del cliente potencial. Autores especializados en usabilidad web indican que una correcta arquitectura de la información en plataformas E-commerce aumenta la probabilidad de conversión transaccional al reducir la fricción en la búsqueda de productos \parencite{Krug2014}.
+
+La Figura \ref{fig:impacto_operativo} ilustra la transición cualitativa del modelo de negocio, proyectando la relación inversamente proporcional entre el esfuerzo administrativo y el nivel de control logístico tras la adopción tecnológica.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/impacto_operativo.png}
+    \caption{\textit{Matriz de impacto: Transición operativa hacia el sistema automatizado.}}
+    \label{fig:impacto_operativo}
+\end{figure}
+
+A pesar de los hallazgos técnicos favorables, la investigación presenta limitaciones que deben contemplarse. La evaluación del rendimiento se ejecutó exclusivamente en un entorno local aislado (Localhost). Esto significa que el sistema operó sin las variables exógenas de una red pública, como la latencia de un servidor de hosting compartido, el ancho de banda del usuario final, los protocolos de seguridad SSL en pasarelas de pago reales y los ataques de denegación de servicio. Asimismo, el éxito operativo del sistema a largo plazo no depende únicamente de la estabilidad del software, sino de la curva de aprendizaje de los administradores de Variedades Melany para asimilar el nuevo flujo de trabajo digital. Estas limitantes establecen la pauta para futuras fases de despliegue a producción y capacitación de personal.

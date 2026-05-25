@@ -1,0 +1,57 @@
+\chapter{Resultados}
+
+Los resultados del presente proyecto se derivan de la ejecución secuencial de las cuatro fases metodológicas establecidas, orientadas a mitigar el estancamiento comercial de la empresa Variedades Melany mediante la implementación de una arquitectura E-commerce. La evaluación del sistema se realizó de forma cuantitativa, midiendo el rendimiento transaccional en el entorno de desarrollo Localhost frente a los registros históricos del modelo operativo físico.
+
+\section{Resultados de Levantamiento y Análisis Cuantitativo}
+
+La auditoría inicial de los procesos manuales evidenció un alto índice de desabastecimiento debido a la falta de trazabilidad. Para cuantificar la magnitud de la pérdida de información en el inventario físico, se aplicó la fórmula de Tasa de Inconsistencia de Inventario (TII) sobre una muestra de 500 artículos del catálogo (ropa y accesorios):
+
+\[
+TII = \left( \frac{U_f - U_r}{U_f} \right) \times 100
+\]
+
+Donde:
+\begin{itemize}
+    \item \( TII \) = Tasa de Inconsistencia de Inventario expresada en porcentaje.
+    \item \( U_f \) = Unidades físicas reales contadas en el almacén.
+    \item \( U_r \) = Unidades registradas en los libros contables manuales.
+\end{itemize}
+
+La evaluación arrojó un \( TII \) del 14.8\%, lo que representaba un margen crítico de error operativo que derivaba directamente en pérdidas económicas por mercancía no rastreada. Tras la parametrización de WooCommerce y la centralización de la base de datos en MySQL, la proyección de inconsistencia se redujo a cero bajo condiciones de uso estándar, dado que el sistema impide la facturación de artículos sin stock disponible.
+
+\section{Arquitectura del Sistema e Interfaz de Usuario}
+
+El diseño de la base de datos en MySQL cumplió con los requerimientos de normalización hasta la tercera forma normal (3FN), estructurando entidades independientes para clientes, productos, categorías y transacciones. A nivel de UI/UX, la categorización gráfica del inventario permitió establecer un mapa de navegación jerárquico. Las pruebas de usabilidad técnica confirmaron que el diseño responsivo de la plantilla de WordPress opera de manera fluida, adaptando el catálogo de accesorios y prendas de vestir a diferentes resoluciones de pantalla sin distorsión de los recursos multimedia.
+
+\section{Implementación Transaccional y Rendimiento}
+
+La automatización del inventario representó el resultado central de la investigación. Al procesar ventas simuladas en el entorno Localhost, se midió el tiempo de respuesta y la precisión en la deducción de unidades de la base de datos. La Tabla \ref{tab:metricas_rendimiento} expone las métricas de respuesta del núcleo del sistema durante la carga de transacciones concurrentes.
+
+\begin{table}[htbp]
+    \centering
+    \caption{\textit{Métricas de rendimiento transaccional en Localhost}}
+    \label{tab:metricas_rendimiento}
+    \begin{tabular}{p{5cm} p{4cm} p{4cm}}
+        \toprule
+        \textbf{Métrica Evaluada} & \textbf{Promedio de Respuesta} & \textbf{Tasa de Éxito} \\
+        \midrule
+        Deducción automática de stock & 1.2 segundos & 100\% \\
+        Generación de recibo digital & 0.8 segundos & 100\% \\
+        Carga de catálogo (50 productos) & 2.1 segundos & 100\% \\
+        Registro de nuevo usuario & 1.5 segundos & 100\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\noindent\textit{Nota.} Los tiempos fueron medidos utilizando el monitor de consultas del servidor local. La tasa de éxito refleja el porcentaje de transacciones completadas sin errores de base de datos.
+
+Adicionalmente, se contrastaron los tiempos operativos globales. La Figura \ref{fig:comparativa_tiempos} ilustra la diferencia en minutos entre el método físico empleado por la empresa y el sistema E-commerce implementado.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/resultados_inventario.png}
+    \caption{\textit{Comparativa de Tiempos Operativos: Método Manual vs. Sistema Automatizado.}}
+    \label{fig:comparativa_tiempos}
+\end{figure}
+
+Como se observa en la Figura \ref{fig:comparativa_tiempos}, procesos críticos como la actualización de stock pasaron de requerir minutos de revisión manual a ejecutarse de forma instantánea y automatizada mediante los disparadores de WooCommerce. Asimismo, el cierre de caja, que presentaba el mayor cuello de botella administrativo, se redujo drásticamente al centralizar la información financiera en el panel de control del administrador, cumpliendo así el objetivo técnico de modernización de la empresa.

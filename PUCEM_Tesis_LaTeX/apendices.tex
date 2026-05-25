@@ -1,0 +1,49 @@
+\chapter{Apéndice A. Interfaces de la Plataforma E-commerce}
+
+El presente apéndice documenta formal y visualmente los resultados técnicos obtenidos tras la configuración, despliegue y optimización del entorno de desarrollo local (\textit{Localhost}). Las capturas de pantalla integradas sirven como evidencia empírica de la maquetación del sistema, la estructuración lógica del catálogo de ropa y accesorios, y la robustez del panel de control administrativo diseñado a medida para la empresa \textbf{Variedades Melany}. 
+
+\section*{A1. Interfaz de Usuario (Frontend) y Experiencia de Navegación}
+ 
+La capa de presentación del sistema (Frontend) fue diseñada bajo los principios de usabilidad web, accesibilidad (W3C) y diseño responsivo (\textit{Mobile-First}). Esto garantiza que el cliente final pueda interactuar con la plataforma y navegar por el catálogo sin experimentar fricciones operativas ni retrasos en la carga de elementos multimedia.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/imagen1.png}
+    \caption{Pantalla principal y entorno visual de la tienda virtual Variedades Melany.}
+    \label{fig:apendice_inicio}
+\end{figure}
+\noindent\textit{Nota.} La interfaz de inicio (Home) establece formalmente la identidad corporativa de la marca mediante una paleta cromática cohesiva. Despliega un mapa de navegación intuitivo, banners promocionales dinámicos y accesos directos que dirigen de manera orgánica al cliente hacia las categorías principales del almacén, reduciendo la tasa de rebote.
+
+\vspace{0.6cm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/imagen2.png}
+    \caption{Catálogo digital interactivo y módulo de gestión de inventario.}
+    \label{fig:apendice_catalogo}
+\end{figure}
+\noindent\textit{Nota.} La interfaz de la tienda expone de forma estructurada las fichas técnicas de los artículos, los precios base, los descuentos aplicables y la disponibilidad de stock en tiempo real. Este módulo opera de forma síncrona, ejecutando consultas indexadas directamente sobre las tablas de inventario alojadas en el motor de bases de datos MySQL, impidiendo la sobreventa de productos.
+
+\clearpage
+
+\section*{A2. Módulos de Envíos, Logística Transaccional y Devoluciones (Backend)}
+
+Las siguientes interfaces corresponden a los módulos lógicos internos (Backend) donde se ejecuta el control estricto de las transacciones financieras, el procesamiento de despachos de mercancía y la automatización de la logística inversa, resolviendo el problema histórico de trazabilidad que afectaba al establecimiento.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/imagen3.png}
+    \caption{Módulo de gestión de envíos, cotización de fletes y logística de entrega.}
+    \label{fig:apendice_envios}
+\end{figure}
+\noindent\textit{Nota.} Interfaz crítica del carrito de compras y pasarela de checkout enfocada en la distribución. Permite al comprador ingresar sus datos de geolocalización, seleccionar la transportadora de su preferencia y visualizar el costo exacto del flete y los tiempos estimados de entrega. Al confirmar, el sistema genera de forma automática la guía interna de despacho y enlaza el pedido al flujo logístico principal.
+
+\vspace{0.6cm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{imagenes/imagen4.png}
+    \caption{Panel administrativo centralizado para el control de devoluciones y garantías.}
+    \label{fig:apendice_devoluciones}
+\end{figure}
+\noindent\textit{Nota.} Entorno operativo de acceso restringido mediante roles y permisos de seguridad para el personal administrativo de Variedades Melany. Desde este panel se auditan las solicitudes de devolución, se gestiona la logística inversa de prendas defectuosas o cambios de talla, y se autoriza la emisión de notas crédito o reembolsos, mitigando los riesgos de pérdidas financieras y mejorando la fidelización del cliente en la fase post-venta.
